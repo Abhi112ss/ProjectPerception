@@ -1,0 +1,20 @@
+# Interfaze-Edge SDK — Backend Dependencies
+
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+pydantic==2.7.1
+
+# PaddleOCR (installs paddlepaddle automatically)
+paddlepaddle-gpu==2.6.1.post120  ; sys_platform != "darwin"
+paddlepaddle==2.6.1              ; sys_platform == "darwin"
+paddleocr==2.7.3
+pymupdf
+
+# Image processing
+opencv-python-headless==4.9.0.80
+Pillow==10.3.0
+numpy==1.26.4
+
+# PyTorch (for CUDA device detection — matches PaddlePaddle CUDA 12.0)
+torch==2.3.0
