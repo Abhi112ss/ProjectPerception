@@ -44,8 +44,9 @@ source .venv/Scripts/activate  # Windows
 pip install -r requirements.txt
 python main.py
 uvicorn main:app --port 8000 --workers 1
+---
 
-### 2. Start the frontend
+### **2. Start the frontend**
 ```bash
 cd interfazeai-ui
 npm install
